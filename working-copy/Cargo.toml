@@ -21,6 +21,7 @@ include = [
 [dependencies]
 async-trait = { workspace = true }
 gix-ignore = { workspace = true }
+jj-cdc = { workspace = true }
 jj-config = { workspace = true }
 jj-core = { workspace = true }
 thiserror = { workspace = true }

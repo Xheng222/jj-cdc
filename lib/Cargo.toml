@@ -37,6 +37,7 @@ globset = { workspace = true }
 indexmap = { workspace = true }
 itertools = { workspace = true }
 jiff = { workspace = true }
+jj-cdc = { workspace = true }
 jj-config = { workspace = true }
 jj-core = { workspace = true }
 jj-default-index = { workspace = true }

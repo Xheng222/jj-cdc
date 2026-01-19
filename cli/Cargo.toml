@@ -86,6 +86,7 @@ indexmap = { workspace = true }
 indoc = { workspace = true }
 itertools = { workspace = true }
 jiff = { workspace = true }
+jj-cdc = { workspace = true }
 jj-frontend = { workspace = true }
 jj-lib = { workspace = true }
 maplit = { workspace = true }

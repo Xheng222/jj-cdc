@@ -1178,6 +1178,12 @@ dependencies = [
 ]
 
 [[package]]
+name = "fastcdc"
+version = "3.2.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "bf51ceb43e96afbfe4dd5c6f6082af5dfd60e220820b8123792d61963f2ce6bc"
+
+[[package]]
 name = "faster-hex"
 version = "0.10.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2733,6 +2739,28 @@ dependencies = [
 ]
 
 [[package]]
+name = "jj-cdc"
+version = "0.47.1"
+dependencies = [
+ "async-trait",
+ "blake2",
+ "digest 0.11.3",
+ "fastcdc",
+ "futures 0.3.34",
+ "gix",
+ "jj-core",
+ "jj-git-backend",
+ "memmap2",
+ "mincdc",
+ "once_cell",
+ "rayon",
+ "serde",
+ "thiserror 2.0.21",
+ "tokio",
+ "tracing",
+]
+
+[[package]]
 name = "jj-cli"
 version = "0.47.1"
 dependencies = [
@@ -2762,6 +2790,7 @@ dependencies = [
  "insta",
  "itertools 0.15.0",
  "jiff 1.0.3",
+ "jj-cdc",
  "jj-cli",
  "jj-frontend",
  "jj-lib",
@@ -2963,6 +2992,7 @@ dependencies = [
  "insta",
  "itertools 0.15.0",
  "jiff 1.0.3",
+ "jj-cdc",
  "jj-config",
  "jj-core",
  "jj-default-index",
@@ -3027,6 +3057,7 @@ dependencies = [
  "either",
  "futures 0.3.34",
  "itertools 0.15.0",
+ "jj-cdc",
  "jj-config",
  "jj-core",
  "jj-local-util",
@@ -3072,6 +3103,7 @@ version = "0.47.1"
 dependencies = [
  "async-trait",
  "gix-ignore",
+ "jj-cdc",
  "jj-config",
  "jj-core",
  "thiserror 2.0.21",
@@ -3367,6 +3399,12 @@ checksum = "2d4139bb28d14ad1facf21d5eb8825051b326e172d216b39f6d31df53cc97862"
 dependencies = [
  "libmimalloc-sys",
 ]
+
+[[package]]
+name = "mincdc"
+version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "1d2923e26fcf6c3699531d13e141a4c18bb0852d5614da154805dcf6348fbf21"
 
 [[package]]
 name = "minimal-lexical"

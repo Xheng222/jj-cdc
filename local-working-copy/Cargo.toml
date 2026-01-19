@@ -24,6 +24,7 @@ bstr = { workspace = true }
 either = { workspace = true }
 futures = { workspace = true }
 itertools = { workspace = true }
+jj-cdc = { workspace = true }
 jj-config = { workspace = true }
 jj-core = { workspace = true }
 jj-local-util = { workspace = true }

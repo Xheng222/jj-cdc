@@ -54,7 +54,7 @@ pub fn default_backend_factories() -> StoreFactories {
         Box::new(|settings, store_path| {
             let git_settings =
                 git_backend_settings(settings).map_err(jj_core::backend::BackendLoadError::new)?;
-            Ok(Box::new(jj_git_backend::git_backend::GitBackend::load(
+            Ok(Box::new(jj_cdc::backend_wrapper::CdcBackendWrapper::load(
                 &git_settings,
                 store_path,
             )?))

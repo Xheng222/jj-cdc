@@ -1,0 +1,43 @@
+[package]
+name = "jj-cdc"
+description = "CDC storge for Jujutsu - an experimental version control system"
+
+version.workspace = true
+license.workspace = true
+rust-version.workspace = true
+edition.workspace = true
+readme.workspace = true
+homepage.workspace = true
+repository.workspace = true
+documentation.workspace = true
+categories.workspace = true
+keywords.workspace = true
+
+include = [
+    "/src/",
+]
+
+[dependencies]
+async-trait = { workspace = true }
+blake2 = { workspace = true }
+digest = { workspace = true }
+fastcdc = { workspace = true }
+futures = { workspace = true }
+gix = { workspace = true, optional = true }
+jj-core = { workspace = true }
+jj-git-backend = { workspace = true, optional = true }
+memmap2 = { workspace = true }
+mincdc = { workspace = true }
+once_cell = { workspace = true }
+rayon = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+
+[features]
+default = ["git"]
+git = ["dep:gix", "dep:jj-git-backend"]
+
+[lints]
+workspace = true
