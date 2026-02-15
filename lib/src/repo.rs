@@ -1519,6 +1519,12 @@ impl MutableRepo {
         self.view.set_remote_bookmark(symbol, remote_ref);
     }
 
+    /// Removes the local Git remote from the view.
+    pub fn remove_local_git(&mut self) {
+        self.view
+            .remove_remote(crate::git::REMOTE_NAME_FOR_LOCAL_GIT_REPO);
+    }
+
     async fn merge_remote_bookmark(
         &mut self,
         symbol: RemoteRefSymbol<'_>,
